@@ -1,0 +1,6 @@
+Future improvements for a possible version 2:
+
+1.Complete Rewrite of StudentDataUploadServiceImpl for better performance, to use Streaming read API for Excel.
+Ref: https://mvnrepository.com/artifact/com.monitorjbl/xlsx-streamer/0.2.3
+
+2.Gender Field should be moved to Credential table from Student and Teacher tables respectively
