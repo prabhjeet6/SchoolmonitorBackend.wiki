@@ -7,3 +7,7 @@ Ref: https://mvnrepository.com/artifact/com.monitorjbl/xlsx-streamer/0.2.3
 3.teaherEmailId and sturdentEmailId fields must be moved to Credential, they may have impact on Student Data Upload API.
 
 4.Constants should be moved out into a properties file.
+
+5.Below configurations need to be changed, when moving to prod as currently, it is pointing to localhost in dev.
+  Register Domains/Host for captcha: https://www.google.com/recaptcha/admin/site/**
+  Generate Site Key:https://www.google.com/recaptcha/admin/create
