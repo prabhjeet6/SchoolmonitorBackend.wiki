@@ -11,3 +11,4 @@ Ref: https://mvnrepository.com/artifact/com.monitorjbl/xlsx-streamer/0.2.3
 5.Below configurations need to be changed, when moving to prod as currently, it is pointing to localhost in dev.
   Register Domains/Host for captcha: https://www.google.com/recaptcha/admin/site/**
   Generate Site Key:https://www.google.com/recaptcha/admin/create
+6. OTP sometimes needs to be parsed and padded with zeros on the LeftHand side.
