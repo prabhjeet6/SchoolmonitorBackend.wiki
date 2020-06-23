@@ -12,5 +12,7 @@ Ref: https://mvnrepository.com/artifact/com.monitorjbl/xlsx-streamer/0.2.3
   Register Domains/Host for captcha: https://www.google.com/recaptcha/admin/site/**
   Generate Site Key:https://www.google.com/recaptcha/admin/create
 
+5.A check should be there to make sure emailId is unique
+
 
 
