@@ -4,7 +4,7 @@ Future improvements for a possible version 2:
 Ref: https://mvnrepository.com/artifact/com.monitorjbl/xlsx-streamer/0.2.3
 
 
-2.teaherEmailId and sturdentEmailId fields  may have impact on Student Data Upload API.
+2. Student Data Upload API should be reviewed because of recent application logic changes.
 
 3.Constants should be moved out into a properties file.
 
