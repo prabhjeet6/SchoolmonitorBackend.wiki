@@ -16,5 +16,7 @@ Ref: https://mvnrepository.com/artifact/com.monitorjbl/xlsx-streamer/0.2.3
 
 6. GMail API can be configured with G suite's developer Admin Console, set up a project and 'App Password'
 
+7. Contact number length should be increased
+
 
 
